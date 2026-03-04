@@ -101,7 +101,7 @@
 import React, { useState, useEffect } from 'react';
 import Header from './Header';
 import Hero from './Hero';
-import { About, WhyChooseUs, Gallery } from './AdditionalSections';
+import { About, WhyChooseUs } from './AdditionalSections';
 import ServicesGrid from './ServicesGrid';
 import FeatureGrid from './FeatureGrid';
 import Certifications from './Certifications';

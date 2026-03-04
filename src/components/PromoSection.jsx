@@ -13,7 +13,7 @@
  * - Update featured package details, end date, and price list
  */
 
-import React, { useState } from 'react';
+import React from 'react';
 
 // ============================================================
 // PROMO CONFIGURATION — Edit this section for monthly updates
